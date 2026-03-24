@@ -30,7 +30,9 @@ export default function Login() {
 
       localStorage.setItem("token", res.data.token);
       localStorage.setItem("role", res.data.role);
+localStorage.setItem("userId", res.data.id);   // store id for all users
 
+    localStorage.setItem("vendorId", res.data.id);
       const role = res.data.role?.toUpperCase();
 
       if (role === "EMPLOYEE") navigate("/employee");
